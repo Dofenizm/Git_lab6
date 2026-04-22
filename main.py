@@ -1,6 +1,6 @@
 def show_main_items():
     limit = 3
-    for index in range(limit):
+    for position in range(limit):
         print(f"Main item {index}")
 
 
