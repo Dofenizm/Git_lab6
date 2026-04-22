@@ -1,4 +1,4 @@
-def score_for(base: int) -> int:
+def calculate_score(base: int) -> int:
     bonus = 2
     return base + bonus
 
