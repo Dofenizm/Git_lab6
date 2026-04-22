@@ -4,5 +4,9 @@ def show_main_items():
         print(f"Main item {index}")
 
 
+def owner():
+    return "main"
+
+
 def message():
     return "main branch demo"
