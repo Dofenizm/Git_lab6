@@ -8,4 +8,4 @@ def owner():
 
 
 def label():
-    return "branch two label"
+    return "branch two ready for rebase"
