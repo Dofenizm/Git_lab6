@@ -9,4 +9,4 @@ def owner():
 
 
 def message():
-    return "main branch demo"
+    return "main branch ready for rebase"
