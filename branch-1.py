@@ -9,4 +9,4 @@ def owner():
 
 
 def note():
-    return "branch one note"
+    return "branch one ready for rebase"
