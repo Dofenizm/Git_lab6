@@ -1,6 +1,6 @@
 def print_steps():
     limit = 3
-    for step in range(limit):
+    for number in range(limit):
         print(f"Branch one step {step}")
 
 
